@@ -1,0 +1,242 @@
+[
+ {
+  "rodada": 0,
+  "slot": "2026-12-14 09:00:00",
+  "http": [
+   500,
+   500,
+   200,
+   200,
+   200,
+   200,
+   200,
+   200
+  ],
+  "corpo": [
+   "{\"success\":false,\"message\":\"The requested appointment is unfortunately not available. Please select a different hour for",
+   "{\"success\":false,\"message\":\"The requested appointment is unfortunately not available. Please select a different hour for",
+   "{\"appointment_id\":74,\"appointment_hash\":\"fedyVPYmpw6Q\"}",
+   "{\"appointment_id\":77,\"appointment_hash\":\"SxqBHRM6k2OJ\"}",
+   "{\"appointment_id\":75,\"appointment_hash\":\"qrm24HvU8fAY\"}",
+   "{\"appointment_id\":73,\"appointment_hash\":\"OUL4hBXz8NoJ\"}",
+   "{\"appointment_id\":76,\"appointment_hash\":\"FedmByK6WLwf\"}",
+   "{\"appointment_id\":78,\"appointment_hash\":\"JTXfl5Ppcias\"}"
+  ]
+ },
+ {
+  "rodada": 1,
+  "slot": "2026-12-14 09:30:00",
+  "http": [
+   200,
+   500,
+   200,
+   500,
+   500,
+   200,
+   200,
+   200
+  ],
+  "corpo": [
+   "{\"appointment_id\":81,\"appointment_hash\":\"KAOqdtcFy087\"}",
+   "{\"success\":false,\"message\":\"The requested appointment is unfortunately not available. Please select a different hour for",
+   "{\"appointment_id\":82,\"appointment_hash\":\"ByYZxbrtCMdf\"}",
+   "{\"success\":false,\"message\":\"The requested appointment is unfortunately not available. Please select a different hour for",
+   "{\"success\":false,\"message\":\"The requested appointment is unfortunately not available. Please select a different hour for",
+   "{\"appointment_id\":79,\"appointment_hash\":\"MZxLPvJn58Rq\"}",
+   "{\"appointment_id\":80,\"appointment_hash\":\"KFlJEzegYBAG\"}",
+   "{\"appointment_id\":83,\"appointment_hash\":\"3KbuPHsUT0gw\"}"
+  ]
+ },
+ {
+  "rodada": 2,
+  "slot": "2026-12-14 10:00:00",
+  "http": [
+   200,
+   500,
+   200,
+   200,
+   500,
+   500,
+   500,
+   200
+  ],
+  "corpo": [
+   "{\"appointment_id\":85,\"appointment_hash\":\"DbqVtdW6UEyx\"}",
+   "{\"success\":false,\"message\":\"The requested appointment is unfortunately not available. Please select a different hour for",
+   "{\"appointment_id\":84,\"appointment_hash\":\"sYdvQijCPE5l\"}",
+   "{\"appointment_id\":87,\"appointment_hash\":\"q9Tw5LFY3RVi\"}",
+   "{\"success\":false,\"message\":\"The requested appointment is unfortunately not available. Please select a different hour for",
+   "{\"success\":false,\"message\":\"The requested appointment is unfortunately not available. Please select a different hour for",
+   "{\"success\":false,\"message\":\"The requested appointment is unfortunately not available. Please select a different hour for",
+   "{\"appointment_id\":86,\"appointment_hash\":\"Tj0Fg7rf9nDo\"}"
+  ]
+ },
+ {
+  "rodada": 3,
+  "slot": "2026-12-14 10:30:00",
+  "http": [
+   200,
+   500,
+   200,
+   200,
+   200,
+   200,
+   500,
+   500
+  ],
+  "corpo": [
+   "{\"appointment_id\":91,\"appointment_hash\":\"6Bh1FXUSNjVD\"}",
+   "{\"success\":false,\"message\":\"The requested appointment is unfortunately not available. Please select a different hour for",
+   "{\"appointment_id\":88,\"appointment_hash\":\"hrdiGWJ43qLM\"}",
+   "{\"appointment_id\":90,\"appointment_hash\":\"fHhyPGTqpojV\"}",
+   "{\"appointment_id\":92,\"appointment_hash\":\"y9KrDJEeW3jf\"}",
+   "{\"appointment_id\":89,\"appointment_hash\":\"T40y6Jhi7BSn\"}",
+   "{\"success\":false,\"message\":\"The requested appointment is unfortunately not available. Please select a different hour for",
+   "{\"success\":false,\"message\":\"The requested appointment is unfortunately not available. Please select a different hour for"
+  ]
+ },
+ {
+  "rodada": 4,
+  "slot": "2026-12-14 11:00:00",
+  "http": [
+   200,
+   500,
+   200,
+   200,
+   500,
+   500,
+   500,
+   200
+  ],
+  "corpo": [
+   "{\"appointment_id\":93,\"appointment_hash\":\"R64b8CtVs7A1\"}",
+   "{\"success\":false,\"message\":\"The requested appointment is unfortunately not available. Please select a different hour for",
+   "{\"appointment_id\":96,\"appointment_hash\":\"7vLZAJE6MDft\"}",
+   "{\"appointment_id\":95,\"appointment_hash\":\"FAkloCV6i2RE\"}",
+   "{\"success\":false,\"message\":\"The requested appointment is unfortunately not available. Please select a different hour for",
+   "{\"success\":false,\"message\":\"The requested appointment is unfortunately not available. Please select a different hour for",
+   "{\"success\":false,\"message\":\"The requested appointment is unfortunately not available. Please select a different hour for",
+   "{\"appointment_id\":94,\"appointment_hash\":\"rNXkSqcJ2Wxu\"}"
+  ]
+ },
+ {
+  "rodada": 5,
+  "slot": "2026-12-14 11:30:00",
+  "http": [
+   200,
+   500,
+   200,
+   500,
+   500,
+   500,
+   500,
+   200
+  ],
+  "corpo": [
+   "{\"appointment_id\":97,\"appointment_hash\":\"dR1ZWa6PJiCA\"}",
+   "{\"success\":false,\"message\":\"The requested appointment is unfortunately not available. Please select a different hour for",
+   "{\"appointment_id\":98,\"appointment_hash\":\"N8a56BYsicZR\"}",
+   "{\"success\":false,\"message\":\"The requested appointment is unfortunately not available. Please select a different hour for",
+   "{\"success\":false,\"message\":\"The requested appointment is unfortunately not available. Please select a different hour for",
+   "{\"success\":false,\"message\":\"The requested appointment is unfortunately not available. Please select a different hour for",
+   "{\"success\":false,\"message\":\"The requested appointment is unfortunately not available. Please select a different hour for",
+   "{\"appointment_id\":99,\"appointment_hash\":\"aeNQP3qc1G6x\"}"
+  ]
+ },
+ {
+  "rodada": 6,
+  "slot": "2026-12-14 12:00:00",
+  "http": [
+   200,
+   500,
+   200,
+   200,
+   200,
+   500,
+   500,
+   200
+  ],
+  "corpo": [
+   "{\"appointment_id\":102,\"appointment_hash\":\"aJCAFVvZsh38\"}",
+   "{\"success\":false,\"message\":\"The requested appointment is unfortunately not available. Please select a different hour for",
+   "{\"appointment_id\":100,\"appointment_hash\":\"w6lbdHzqIfJt\"}",
+   "{\"appointment_id\":103,\"appointment_hash\":\"AwtUsjeFRcoM\"}",
+   "{\"appointment_id\":104,\"appointment_hash\":\"83EJTY0nZzVg\"}",
+   "{\"success\":false,\"message\":\"The requested appointment is unfortunately not available. Please select a different hour for",
+   "{\"success\":false,\"message\":\"The requested appointment is unfortunately not available. Please select a different hour for",
+   "{\"appointment_id\":101,\"appointment_hash\":\"aYo450PTswml\"}"
+  ]
+ },
+ {
+  "rodada": 7,
+  "slot": "2026-12-14 12:30:00",
+  "http": [
+   500,
+   500,
+   500,
+   200,
+   200,
+   200,
+   200,
+   200
+  ],
+  "corpo": [
+   "{\"success\":false,\"message\":\"The requested appointment is unfortunately not available. Please select a different hour for",
+   "{\"success\":false,\"message\":\"The requested appointment is unfortunately not available. Please select a different hour for",
+   "{\"success\":false,\"message\":\"The requested appointment is unfortunately not available. Please select a different hour for",
+   "{\"appointment_id\":108,\"appointment_hash\":\"5LBD9spSAw36\"}",
+   "{\"appointment_id\":106,\"appointment_hash\":\"BHyegQ25JbPO\"}",
+   "{\"appointment_id\":109,\"appointment_hash\":\"X5Q1F0HYdJWt\"}",
+   "{\"appointment_id\":105,\"appointment_hash\":\"RLCMw3NYWQGt\"}",
+   "{\"appointment_id\":107,\"appointment_hash\":\"8msgZafG7AUX\"}"
+  ]
+ },
+ {
+  "rodada": 8,
+  "slot": "2026-12-14 13:00:00",
+  "http": [
+   500,
+   200,
+   500,
+   500,
+   200,
+   200,
+   500,
+   500
+  ],
+  "corpo": [
+   "{\"success\":false,\"message\":\"The requested appointment is unfortunately not available. Please select a different hour for",
+   "{\"appointment_id\":112,\"appointment_hash\":\"I5jlepVbFNMh\"}",
+   "{\"success\":false,\"message\":\"The requested appointment is unfortunately not available. Please select a different hour for",
+   "{\"success\":false,\"message\":\"The requested appointment is unfortunately not available. Please select a different hour for",
+   "{\"appointment_id\":110,\"appointment_hash\":\"oVtBz5vNUkGs\"}",
+   "{\"appointment_id\":111,\"appointment_hash\":\"jJS65dYLk7CM\"}",
+   "{\"success\":false,\"message\":\"The requested appointment is unfortunately not available. Please select a different hour for",
+   "{\"success\":false,\"message\":\"The requested appointment is unfortunately not available. Please select a different hour for"
+  ]
+ },
+ {
+  "rodada": 9,
+  "slot": "2026-12-14 13:30:00",
+  "http": [
+   500,
+   500,
+   200,
+   500,
+   200,
+   500,
+   500,
+   200
+  ],
+  "corpo": [
+   "{\"success\":false,\"message\":\"The requested appointment is unfortunately not available. Please select a different hour for",
+   "{\"success\":false,\"message\":\"The requested appointment is unfortunately not available. Please select a different hour for",
+   "{\"appointment_id\":114,\"appointment_hash\":\"ZQVc6FnAmp49\"}",
+   "{\"success\":false,\"message\":\"The requested appointment is unfortunately not available. Please select a different hour for",
+   "{\"appointment_id\":115,\"appointment_hash\":\"bkmZuvtU0sTV\"}",
+   "{\"success\":false,\"message\":\"The requested appointment is unfortunately not available. Please select a different hour for",
+   "{\"success\":false,\"message\":\"The requested appointment is unfortunately not available. Please select a different hour for",
+   "{\"appointment_id\":113,\"appointment_hash\":\"kcZs78mHMY93\"}"
+  ]
+ }
+]

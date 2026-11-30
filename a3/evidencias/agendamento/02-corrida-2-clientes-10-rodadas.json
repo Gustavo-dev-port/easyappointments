@@ -1,0 +1,122 @@
+[
+ {
+  "rodada": 0,
+  "slot": "2026-12-07 09:00:00",
+  "http": [
+   200,
+   200
+  ],
+  "corpo": [
+   "{\"appointment_id\":53,\"appointment_hash\":\"Ts3NjtFiVyZg\"}",
+   "{\"appointment_id\":54,\"appointment_hash\":\"EZK1UFioG3q9\"}"
+  ]
+ },
+ {
+  "rodada": 1,
+  "slot": "2026-12-07 09:30:00",
+  "http": [
+   200,
+   200
+  ],
+  "corpo": [
+   "{\"appointment_id\":55,\"appointment_hash\":\"d49H6LwKjDiA\"}",
+   "{\"appointment_id\":56,\"appointment_hash\":\"xVwCh7rJZXyz\"}"
+  ]
+ },
+ {
+  "rodada": 2,
+  "slot": "2026-12-07 10:00:00",
+  "http": [
+   200,
+   200
+  ],
+  "corpo": [
+   "{\"appointment_id\":57,\"appointment_hash\":\"hM9Hac0BQeyT\"}",
+   "{\"appointment_id\":58,\"appointment_hash\":\"Snx1296pRyvP\"}"
+  ]
+ },
+ {
+  "rodada": 3,
+  "slot": "2026-12-07 10:30:00",
+  "http": [
+   200,
+   200
+  ],
+  "corpo": [
+   "{\"appointment_id\":60,\"appointment_hash\":\"rxOWYMEeuIL1\"}",
+   "{\"appointment_id\":59,\"appointment_hash\":\"asJmy7RPQ6UK\"}"
+  ]
+ },
+ {
+  "rodada": 4,
+  "slot": "2026-12-07 11:00:00",
+  "http": [
+   200,
+   200
+  ],
+  "corpo": [
+   "{\"appointment_id\":62,\"appointment_hash\":\"Hl4oUWt2IP3Z\"}",
+   "{\"appointment_id\":61,\"appointment_hash\":\"aYNX6biSOdc1\"}"
+  ]
+ },
+ {
+  "rodada": 5,
+  "slot": "2026-12-07 11:30:00",
+  "http": [
+   200,
+   200
+  ],
+  "corpo": [
+   "{\"appointment_id\":63,\"appointment_hash\":\"ZKpeQ7svFw8X\"}",
+   "{\"appointment_id\":64,\"appointment_hash\":\"pCQMnPHBi5AN\"}"
+  ]
+ },
+ {
+  "rodada": 6,
+  "slot": "2026-12-07 12:00:00",
+  "http": [
+   200,
+   200
+  ],
+  "corpo": [
+   "{\"appointment_id\":66,\"appointment_hash\":\"MhZ0H7puCcUW\"}",
+   "{\"appointment_id\":65,\"appointment_hash\":\"eTcWpn8PjwNB\"}"
+  ]
+ },
+ {
+  "rodada": 7,
+  "slot": "2026-12-07 12:30:00",
+  "http": [
+   200,
+   200
+  ],
+  "corpo": [
+   "{\"appointment_id\":68,\"appointment_hash\":\"PAvqkwHn4KM5\"}",
+   "{\"appointment_id\":67,\"appointment_hash\":\"2RDnl3GLXWSe\"}"
+  ]
+ },
+ {
+  "rodada": 8,
+  "slot": "2026-12-07 13:00:00",
+  "http": [
+   200,
+   200
+  ],
+  "corpo": [
+   "{\"appointment_id\":70,\"appointment_hash\":\"FMRuvXC1zBwc\"}",
+   "{\"appointment_id\":69,\"appointment_hash\":\"ADlkvgjsiZcf\"}"
+  ]
+ },
+ {
+  "rodada": 9,
+  "slot": "2026-12-07 13:30:00",
+  "http": [
+   200,
+   200
+  ],
+  "corpo": [
+   "{\"appointment_id\":71,\"appointment_hash\":\"YCQ8uXxTWsOS\"}",
+   "{\"appointment_id\":72,\"appointment_hash\":\"94E7dywbTRWs\"}"
+  ]
+ }
+]
