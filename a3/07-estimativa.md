@@ -129,4 +129,4 @@ Datas de merge dos PRs, para ajudar a preencher as datas reais de conclusão (o 
 
 A estimativa inicial do projeto foi realizada em grupo no dia 18/11/2026, utilizando Story Points para representar o esforço relativo das atividades.
 
-Foram planejados 11 itens, totalizando 39 pontos (T1 a T10 somam 36; o item "Relatório e slides", com 3 pontos, entrou depois), com definição de responsáveis, datas estimadas e dependências.
+Foram planejados 11 itens, totalizando 39 pontos (T1 a T10 somam 36; o item "Relatório e slides" soma mais 3 pontos e não estava na soma anterior de 36), com definição de responsáveis, datas estimadas e dependências.
