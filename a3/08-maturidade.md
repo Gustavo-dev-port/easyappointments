@@ -34,7 +34,7 @@ Foram selecionadas seis áreas do processo que possuem relação direta com a ex
 | Monitoramento das atividades | Tabela de acompanhamento com datas estimadas e status dos entregáveis. | 2 — Gerenciado | O grupo acompanha a situação das tarefas, porém nem todas possuem data real de conclusão ou esforço realizado registrado. |
 | Gestão de configuração | Repositório GitHub, branch a3/base, histórico de commits e Pull Requests. | 2 — Gerenciado | Há controle de versões e organização das alterações, com integração por Pull Request e registro das mudanças. |
 | Garantia da qualidade | Plano de qualidade, auditoria do processo, revisão independente do Availability, PHPStan e pipeline com Quality Gate. | 2 — Gerenciado | Existem práticas e critérios definidos, além de revisão independente documentada. Ainda há pontos de atenção na rastreabilidade completa das evidências. |
-| Verificação e validação | PHPUnit com 108 testes e 171 asserções, testes funcionais e cobertura de 89,59% no Availability. | 2 — Gerenciado | Os testes são executados e existem evidências de validação. A cobertura evoluiu significativamente após a integração do PR #7. |
+| Verificação e validação | PHPUnit com 204 testes e 296 asserções (CI, commit fd86c5d0), testes funcionais e cobertura de 94,80% no Availability. | 2 — Gerenciado | Os testes são executados e existem evidências de validação. A cobertura evoluiu significativamente após os PRs #7 e #9. Cobertura mede linhas executadas, não a capacidade de detectar erros; essa verificação depende do experimento de mutation testing. |
 | Medição e análise | Painel de métricas de produto e processo, incluindo cobertura, depreciações, vulnerabilidades, falhas de CI e duração do pipeline. | 2 — Gerenciado | Foram definidos indicadores e metas, mas parte das métricas de processo ainda não possui dados suficientes para análise quantitativa. |
 
 ### 3.1 Resultado geral do diagnóstico
@@ -43,7 +43,7 @@ O processo do Squad 04 apresenta características próximas ao Nível 2 — Gere
 
 Essa classificação é justificada pela existência de planejamento, distribuição de responsabilidades, controle de versões, testes automatizados, pipeline, revisão independente e acompanhamento de indicadores.
 
-A equipe também demonstrou evolução nas práticas de qualidade durante o projeto. Um exemplo é o aumento da cobertura de linhas do módulo Availability de 24,91% para 89,59%, após a integração do PR #7.
+A equipe também demonstrou evolução nas práticas de qualidade durante o projeto. Um exemplo é o aumento da cobertura de linhas do módulo Availability de 24,91% para 89,59% após o PR #7 e para 94,80% após o PR #9.
 
 Apesar dos avanços, ainda existem oportunidades de melhoria relacionadas ao registro do esforço realizado, ao acompanhamento das tarefas e à consolidação das evidências.
 
@@ -63,15 +63,15 @@ Pontos positivos identificados:
 - O pipeline de integração contínua foi configurado e possui registros de execução.
 - Foram estabelecidos critérios de qualidade para apoiar a integração das alterações.
 - A revisão independente do módulo Availability foi realizada e registrada na ATA 02.
-- A integração do PR #7 ampliou a suíte para 108 testes e 171 asserções, sem falhas reportadas.
-- A cobertura de linhas de Availability.php aumentou de 24,91% para 89,59%, superando a meta de 80% registrada no plano de testes.
+- A integração do PR #7 ampliou a suíte para 108 testes e 171 asserções, sem falhas reportadas. Após o PR #9, o CI registra 204 testes e 296 asserções (4 ignorados).
+- A cobertura de linhas de Availability.php aumentou de 24,91% para 89,59% (PR #7) e para 94,80% (PR #9), superando a meta de 80% registrada no plano de testes.
 
 Dificuldades identificadas:
 
 - A cobertura inicial de Availability era de 24,91%, abaixo da meta de 40% estabelecida no planejamento de qualidade.
 - Foram registradas 7 depreciações na execução inicial da suíte PHP.
 - A auditoria das dependências npm identificou 3 vulnerabilidades, sendo 1 moderada e 2 altas.
-- Foram observadas 3 falhas em 12 execuções do pipeline, correspondendo a uma taxa de 25%.
+- Foram observadas 3 falhas em 12 execuções do pipeline, correspondendo a uma taxa de 25%. Em 30/11/2026 o histórico tem 13 falhas em 41 execuções (31,7%); 2 delas foram provas propositais e 9 ocorreram na branch do PR #7.
 - A revisão técnica identificou dois pontos de atenção no comportamento legado: REV-01, relacionado à antecedência mínima, e REV-04, relacionado ao tratamento de datas passadas.
 
 Ações de melhoria:
@@ -137,7 +137,7 @@ Os OKRs foram definidos para transformar os pontos identificados no diagnóstico
 
 | Resultado-chave | Indicador | Meta |
 |---|---|---|
-| KR1 | Cobertura de linhas do Availability | Manter cobertura igual ou superior a 80%, considerando o resultado atual de 89,59%. |
+| KR1 | Cobertura de linhas do Availability | Manter cobertura igual ou superior a 80%, considerando o resultado atual de 94,80% (commit fd86c5d0). |
 | KR2 | Alterações críticas com testes automatizados relacionados | Atingir 100% antes da integração. |
 | KR3 | Alterações críticas revisadas por outro integrante | Atingir 100% antes da integração. |
 
@@ -145,7 +145,7 @@ Os OKRs foram definidos para transformar os pontos identificados no diagnóstico
 
 | Resultado-chave | Indicador | Meta |
 |---|---|---|
-| KR1 | Taxa de falha do pipeline | Reduzir de 25% para até 10%. |
+| KR1 | Taxa de falha do pipeline | Reduzir de 25% (3 em 12 execuções; 31,7% em 30/11) para até 10%. |
 | KR2 | Novos erros identificados pelo PHPStan | Manter em zero. |
 | KR3 | Vulnerabilidades altas ou críticas nas dependências | Reduzir para zero ou registrar justificativa formal para eventual risco não corrigido. |
 
@@ -163,12 +163,12 @@ O acompanhamento dos OKRs utiliza os indicadores definidos no painel de métrica
 
 | Objetivo | Indicador | Valor inicial | Resultado mais recente | Meta | Evidência |
 |---|---|---|---|---|---|
-| Confiabilidade do Availability | Cobertura de linhas | 24,91% | 89,59% | ≥ 80% | Relatório Clover e pr7-cobertura-log.txt |
-| Confiabilidade do Availability | Testes automatizados | 95 testes | 108 testes | Testes para 100% das alterações críticas | Registros PHPUnit e PR #7 |
-| Confiabilidade do Availability | Revisões independentes | Sem comprovação inicial | Revisão registrada | 100% das alterações críticas revisadas | ATA 02 e PR #7 |
-| Estabilidade da CI | Taxa de falhas | 25% | 25% na medição consolidada disponível | ≤ 10% | Histórico do GitHub Actions |
+| Confiabilidade do Availability | Cobertura de linhas | 24,91% | 94,80% (89,59% após o PR #7) | ≥ 80% | Log do CI no commit fd86c5d0 e execucao-pr7.txt |
+| Confiabilidade do Availability | Testes automatizados | 95 testes | 204 testes (108 após o PR #7) | Testes para 100% das alterações críticas | Registros PHPUnit, PRs #7 e #9 |
+| Confiabilidade do Availability | Revisões independentes | Sem comprovação inicial | Ata de revisão registrada; REV-01 parcial e REV-04 aberto | 100% das alterações críticas revisadas | Ata de revisão (`a3/atas/`) e PR #7 |
+| Estabilidade da CI | Taxa de falhas | 25% (3 em 12) | 31,7% (13 em 41 execuções, 30/11) | ≤ 10% | Histórico do GitHub Actions |
 | Estabilidade da CI | Erros PHPStan | 0 | 0 | 0 novos erros | Relatório PHPStan |
-| Estabilidade da CI | Vulnerabilidades altas ou críticas | 2 altas | Não reavaliado | Zero ou justificativa formal | Relatório npm |
+| Estabilidade da CI | Vulnerabilidades altas ou críticas | 2 altas | 2 altas (reavaliado em 30/11 com `npm audit`: brace-expansion e source-map-js) | Zero ou justificativa formal | `a3/evidencias/metricas/npm-audit-fd86c5d0.txt` |
 | Organização do processo | Tarefas com dados completos | Não consolidado | Não consolidado | 100% | Planilha de estimativa e planejamento |
 | Organização do processo | Esforço realizado registrado | Não consolidado | Não consolidado | 100% das próximas atividades | Registros de esforço |
 | Organização do processo | Retrospectivas documentadas | Registros em elaboração | 2 registros previstos no planejamento | 2 retrospectivas | Atas de retrospectiva |
@@ -181,7 +181,7 @@ Quando uma meta não for atingida, a ação correspondente consiste em analisar 
 
 O diagnóstico indica que o Squad 04 possui práticas de planejamento, controle de versões, testes, integração contínua, revisão independente e medição de qualidade, aproximando-se do Nível 2 — Gerenciado do CMMI no contexto deste projeto acadêmico.
 
-Durante a execução da A3, foram observados avanços importantes na qualidade técnica do módulo Availability. A cobertura de linhas passou de 24,91% para 89,59%, enquanto a suíte automatizada evoluiu de 95 testes e 140 asserções para 108 testes e 171 asserções, sem falhas reportadas após a integração do PR #7.
+Durante a execução da A3, foram observados avanços importantes na qualidade técnica do módulo Availability. A cobertura de linhas passou de 24,91% para 94,80% (89,59% após o PR #7), enquanto a suíte automatizada evoluiu de 95 testes e 140 asserções para 204 testes e 296 asserções (108 e 171 após o PR #7), sem falhas reportadas após a integração do PR #7.
 
 A revisão independente também contribuiu para identificar e documentar pontos de atenção no código legado, fortalecendo o processo de verificação e validação.
 

@@ -90,10 +90,10 @@ A tabela apresenta o acompanhamento informado pela equipe no planejamento inicia
 | Testes automatizados (TDD e Gherkin) | 23/11/2026 | Não informada | Não calculável | 3 | Não registrado | Não calculável |
 | Pipeline com quality gate | 20/11/2026 | Não registrada | Não calculável | 5 | Não registrado | Não calculável |
 | Gestão de configuração | 20/11/2026 | Não informada | Não calculável | 5 | Não registrado | Não calculável |
-| Métricas | 25/11/2026 | 29/11/2026 | Não calculável | 5 | Não registrado | Não calculável |
+| Métricas | 25/11/2026 | 29/11/2026 | 4 dias | 5 | Não registrado | Não calculável |
 | Estimativa e planejamento | 18/11/2026 | 18/11/2026 | 0 dias | 1 | 1 | 0 |
-| Maturidade e melhoria | 25/11/2026 | 28/11/202 | 3 dias | 3 | Não registrado | Não calculável |
-| Manutenção e evolução | 01/12/2026 | 28/11/2026 | -3 diasl | 3 | Não registrado | Não calculável |
+| Maturidade e melhoria | 25/11/2026 | 28/11/2026 | 3 dias | 3 | Não registrado | Não calculável |
+| Manutenção e evolução | 01/12/2026 | 28/11/2026 | -3 dias | 3 | Não registrado | Não calculável |
 | Experimento de inovação | 01/12/2026 | Não informada | Não calculável | 5 | Não registrado | Não calculável |
 | Relatório e slides | 02/12/2026 | Não informada | Não calculável | 3 | Não registrado | Não calculável |
 
@@ -101,8 +101,32 @@ A tabela apresenta o acompanhamento informado pela equipe no planejamento inicia
 
 A tarefa T7 foi concluída na mesma data prevista, 18/11/2026, portanto não apresentou desvio de prazo.
 
+Desvios calculáveis com as datas registradas: Métricas (+4 dias), Maturidade e melhoria (+3 dias) e Manutenção e evolução (-3 dias, adiantada). Para os demais entregáveis falta a data real de conclusão; o desvio de esforço só existe para T7, único com horas registradas.
+
+Observações da auditoria de 30/11/2026:
+
+- T8 (Maturidade) depende de T6 (Métricas), mas consta como concluída em 28/11, antes de T6 (29/11). Registrar se T8 usou valores provisórios de T6.
+- A conclusão de T6 em 29/11 refere-se ao rascunho; a coluna "Depois" do painel só fica definitiva em 01/12 (PR do E6 em aberto no repositório).
+- O escopo de T9 ("Classificar a mudança (CR-01)") ficou menor que o entregável: o E9 passou a ter cinco solicitações (CR-01 a CR-05).
+
+### 6.3 Datas verificáveis no GitHub
+
+Datas de merge dos PRs, para ajudar a preencher as datas reais de conclusão (o grupo deve confirmar a que entregável cada uma corresponde):
+
+| PR | Conteúdo | Merge |
+|---|---|---|
+| #1 | Prova do gate de cobertura (pipeline) | 19/11/2026 |
+| #2 | Análise estática com PHPStan e baseline | 19/11/2026 |
+| #3 | Prova do PHPStan (erro proposital) | 20/11/2026 |
+| #4 e #5 | README do A3 e modelo de pull request | 22/11/2026 |
+| #6 | BookingPolicyValidator com TDD (RN11) | 24/11/2026 |
+| #7 | Estratégia de testes (E2) e testes unitários do Availability (E3) | 24/11/2026 |
+| #8 | BDD da RN11 com Behat | 24/11/2026 |
+| #9 | Cobertura do Availability e meta de 80% no gate | 24/11/2026 |
+| #10 | Documentos e evidências dos entregáveis 1 a 5 | 30/11/2026 |
+
 ## 7. Conclusão
 
 A estimativa inicial do projeto foi realizada em grupo no dia 18/11/2026, utilizando Story Points para representar o esforço relativo das atividades.
 
-Foram planejados 11 itens, totalizando 36 pontos, com definição de responsáveis, datas estimadas e dependências.
+Foram planejados 11 itens, totalizando 39 pontos (T1 a T10 somam 36; o item "Relatório e slides", com 3 pontos, entrou depois), com definição de responsáveis, datas estimadas e dependências.
