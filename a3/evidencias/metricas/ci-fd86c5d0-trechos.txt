@@ -1,0 +1,30 @@
+Trechos do log do CI - run 45494842971 - commit fd86c5d0 - 24/11/2026 (extraido em 30/11/2026)
+Fonte: gh run view 45494842971 --repo Gustavo-dev-port/easyappointments --log
+
+2026-11-24T21:49:23.4209886Z Tests: 204, Assertions: 296, Deprecations: 7, Skipped: 4.
+2026-11-24T21:49:23.4210614Z 
+2026-11-24T21:49:23.4418274Z Generating code coverage report in Clover XML format ... done [00:00.020]
+2026-11-24T21:49:23.4420897Z 
+2026-11-24T21:49:23.4420908Z 
+2026-11-24T21:49:23.4421291Z Code Coverage Report:
+2026-11-24T21:49:23.4422116Z   2026-11-24 21:49:23
+2026-11-24T21:49:23.4422589Z 
+2026-11-24T21:49:23.4422891Z  Summary:
+2026-11-24T21:49:23.4423594Z   Classes:  5.26% (1/19)
+2026-11-24T21:49:23.4424437Z   Methods: 15.60% (22/141)
+2026-11-24T21:49:23.4425291Z   Lines:   22.61% (450/1990)
+2026-11-24T21:49:23.4425846Z 
+2026-11-24T21:49:23.4426158Z Availability
+2026-11-24T21:49:23.4427212Z   Methods:  77.78% ( 7/ 9)   Lines:  94.80% (255/269)
+2026-11-24T21:49:23.4428347Z BookingPolicyValidator
+2026-11-24T21:49:23.4428811Z   Methods: 100.00% ( 2/ 2)   Lines: 100.00% (  5/  5)
+2026-11-24T21:49:23.4429302Z Caldav_sync
+2026-11-24T21:49:23.4429657Z   Methods:  22.58% ( 7/31)   Lines:  37.47% (145/387)
+2026-11-24T21:49:23.4430116Z Google_sync
+2026-11-24T21:49:23.4430468Z   Methods:   5.00% ( 1/20)   Lines:   3.90% (  9/231)
+2026-11-24T21:49:23.4430935Z Timezones
+2026-11-24T21:49:23.4431285Z   Methods:  62.50% ( 5/ 8)   Lines:  78.26% ( 36/ 46)
+2026-11-24T21:49:23.7179697Z 2 scenarios (2 passed)
+2026-11-24T21:49:23.7180137Z 8 steps (8 passed)
+2026-11-24T21:49:23.7790004Z Quality gate aprovado.
+2026-11-24T21:49:04.3701541Z 3 vulnerabilities (1 moderate, 2 high)
