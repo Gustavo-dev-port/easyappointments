@@ -1,0 +1,22 @@
+## E3: janela book_advance_timeout x remarcar x cancelar (banco descartavel; timeout = 100000 min)
+hash escolhido (sintetico): HtozbCrAOJa3
+100000
+-- GET remarcar:
+appointment_locked
+appointment_locked
+locked_period_saved":"Blocked period saved successfully.","blocked_period_deleted":"Bl
+-- POST cancelar:
+HTTP 200
+0
+30
+## E3b (repeticao com verificacao do texto da pagina): hash sintetico VKEvqpZ1X9Q6
+-- GET remarcar com timeout=100000 -> texto:
+      2 cannot be changed less than 
+      2 cannot be undone
+      1 locked_period_saved
+-- GET remarcar com timeout=30 (controle) -> texto:
+      1 cannot be changed less than 
+      2 cannot be undone
+## E3c: contagem de 'Modification impossible!' (titulo da tela de bloqueio) na pagina de remarcar
+timeout=100000: 2
+timeout=30:     1

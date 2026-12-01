@@ -1,0 +1,6 @@
+## Controle sequencial: 3o cliente tenta o horario 2026-12-07 09:00 (ja ocupado por 2 reservas da corrida) -- esperado: rejeicao
+{"success":false,"message":"The requested appointment is unfortunately not available. Please select a different hour for your appointment."}
+HTTP 500
+## Controle sequencial 2: horario livre 2026-12-08 09:00 -- esperado: aceito (1 reserva)
+{"appointment_id":116,"appointment_hash":"lWAZQEnIKGkN"}
+HTTP 200

@@ -1,0 +1,5 @@
+## E4: remarcar (manage_mode) um agendamento DENTRO da janela de bloqueio, chamando o endpoint direto (sem a tela). Banco descartavel.
+agendamento id=100 (2026-12-14 12:00) | book_advance_timeout=100000 min (~69,4 dias) | novo horario 2027-02-15 10:00 (dentro do limite de 90 dias, fora da janela de 69 dias)
+{"appointment_id":100,"appointment_hash":"w6lbdHzqIfJt"}
+100	2027-02-15 10:00:00	Booked
+book_advance_timeout restaurado =	30
