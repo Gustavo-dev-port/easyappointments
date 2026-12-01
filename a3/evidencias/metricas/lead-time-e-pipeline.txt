@@ -1,0 +1,20 @@
+Lead time por PR (primeiro commit -> merge) e tempo de pipeline - extraido em 30/11/2026
+
+PR | merge (UTC) | primeiro commit (UTC) | commits | lead time (h)
+#1 | 2026-11-19T02:27:35Z | 2026-11-19T02:07:01Z | 3 | 0.34
+#2 | 2026-11-19T16:34:08Z | 2026-11-19T03:04:47Z | 1 | 13.49
+#3 | 2026-11-20T00:05:47Z | 2026-11-19T17:09:31Z | 3 | 6.94
+#4 | 2026-11-22T17:09:08Z | 2026-11-22T16:53:29Z | 1 | 0.26
+#5 | 2026-11-22T17:45:19Z | 2026-11-22T17:40:43Z | 1 | 0.08
+#6 | 2026-11-24T19:50:43Z | 2026-11-24T17:09:03Z | 4 | 2.69
+#7 | 2026-11-24T20:39:35Z | 2026-11-24T17:35:56Z | 15 | 3.06
+#8 | 2026-11-24T20:13:37Z | 2026-11-24T18:05:24Z | 4 | 2.14
+#9 | 2026-11-24T21:48:50Z | 2026-11-24T20:16:43Z | 3 | 1.54
+
+Antes (PRs #1-#5): media 4,22 h; mediana 0,34 h; maximo 13,49 h
+Depois (PRs #6-#9): media 2,36 h; mediana 2,42 h; maximo 3,06 h
+
+Pipeline (updatedAt - startedAt, 41 execucoes concluidas):
+Antes (criadas ate 22/11): 17 execucoes, media 51,3 s, 4 falhas
+Depois (23/11 a 30/11): 24 execucoes, media 46,5 s, 9 falhas, maximo 73 s
+Total: 41 execucoes, media 48,5 s, 13 falhas (31,7%)
